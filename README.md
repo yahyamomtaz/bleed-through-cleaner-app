@@ -100,8 +100,8 @@ gcloud run deploy bleed-through-cleaner-app \
 
 input & output
 
-<img src="input.png" width="270" alt="input">
-<img src="output.png" width="250" alt="output">
+<img src="input.png" width="225" alt="input">
+<img src="output.png" width="210" alt="output">
 
 ## Citation
 
